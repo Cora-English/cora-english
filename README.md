@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Cora 👋
 
-<!--
-**Cora-English/cora-english** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second-year Computer Science student at Queen's University Belfast  
+💻 Interested in software engineering, databases, and scientific computing  
+🔭 Currently working on: Bistro Buddy (reservation management system)  
+🌱 Learning: Full-stack development, system design  
 
-Here are some ideas to get you started:
+## Technologies I work with:
+- **Languages:** Java, Python, JavaScript, SQL, HTML/CSS, C++
+- **Tools:** MySQL, Git, VS Code, TKinter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects:
+- 🍽️ **[Bistro Buddy](link)** - Full-stack reservation management system
+- 🏛️ **[Museum Management System](link)** - OOP console application in Java
+
+📫 Reach me: cenglish08@qub.ac.uk
